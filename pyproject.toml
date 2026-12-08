@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feiertage-cli"
+version = "0.1.0"
+description = "A CLI application to generate German public holiday calendars."
+requires-python = ">=3.10"
+dependencies = [
+    "ics>=0.7.2",
+    "requests>=2.31.0"
+]
+
+[project.scripts]
+feiertage = "feiertage_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
