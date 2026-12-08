@@ -29,7 +29,7 @@ The application retrieves public holiday data from the [Feiertage API](https://f
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/feiertage-cli.git
+git clone https://github.com/Bionema/feiertage-cli.git
 cd feiertage-cli
 ```
 
